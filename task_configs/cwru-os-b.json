@@ -1,0 +1,89 @@
+{
+  "task_type": "open_set",
+  "partition": "balanced",
+  "balanced": true,
+  "known_classes": [
+    0,
+    1,
+    2,
+    7,
+    8
+  ],
+  "unknown_classes": [
+    3,
+    4,
+    5,
+    6,
+    9
+  ],
+  "label_map": {
+    "0": 0,
+    "1": 1,
+    "2": 2,
+    "7": 3,
+    "8": 4
+  },
+  "inverse_label_map": {
+    "0": 0,
+    "1": 1,
+    "2": 2,
+    "3": 7,
+    "4": 8
+  },
+  "class_names": {
+    "0": "Normal",
+    "1": "IR007",
+    "2": "IR014",
+    "3": "IR021",
+    "4": "OR007",
+    "5": "OR014",
+    "6": "OR021",
+    "7": "Ball007",
+    "8": "Ball014",
+    "9": "Ball021"
+  },
+  "mapped_class_names": {
+    "0": "Normal",
+    "1": "IR007",
+    "2": "IR014",
+    "3": "Ball007",
+    "4": "Ball014"
+  },
+  "num_known": 5,
+  "num_unknown": 5,
+  "openness": 0.5,
+  "num_clients": 3,
+  "num_all_classes": 10,
+  "sample_length": 1024,
+  "overlap": 0.5,
+  "samples_per_class_per_client": 100,
+  "test_samples_per_class": 30,
+  "test_total_known": 150,
+  "test_total_unknown": 150,
+  "train_val_split": "80:20",
+  "class_proportions": {
+    "0": {
+      "0": 0.2,
+      "1": 0.2,
+      "2": 0.2,
+      "7": 0.2,
+      "8": 0.2
+    },
+    "1": {
+      "0": 0.2,
+      "1": 0.2,
+      "2": 0.2,
+      "7": 0.2,
+      "8": 0.2
+    },
+    "2": {
+      "0": 0.2,
+      "1": 0.2,
+      "2": 0.2,
+      "7": 0.2,
+      "8": 0.2
+    }
+  },
+  "random_seed": 42,
+  "data_source": "CWRU 1HP"
+}

@@ -1,0 +1,120 @@
+{
+  "task_type": "open_set",
+  "task_name": "pu_os_ii",
+  "partition": "balanced",
+  "balanced": true,
+  "data_source": "Paderborn University Bearing Dataset",
+  "operating_condition": "N15_M07_F10",
+  "source_files": [
+    "N15_M07_F10_K001_1.mat",
+    "N15_M07_F10_K001_2.mat",
+    "N15_M07_F10_K001_3.mat",
+    "N15_M07_F10_K001_4.mat",
+    "N15_M07_F10_K001_5.mat",
+    "N15_M07_F10_K001_6.mat",
+    "N15_M07_F10_KI21_1.mat",
+    "N15_M07_F10_KI21_2.mat",
+    "N15_M07_F10_KI21_3.mat",
+    "N15_M07_F10_KI21_4.mat",
+    "N15_M07_F10_KI21_5.mat",
+    "N15_M07_F10_KI21_6.mat",
+    "N15_M07_F10_KA04_1.mat",
+    "N15_M07_F10_KA04_2.mat",
+    "N15_M07_F10_KA04_3.mat",
+    "N15_M07_F10_KA04_4.mat",
+    "N15_M07_F10_KA04_5.mat",
+    "N15_M07_F10_KA04_6.mat",
+    "N15_M07_F10_KB23_1.mat",
+    "N15_M07_F10_KB23_2.mat",
+    "N15_M07_F10_KB23_3.mat",
+    "N15_M07_F10_KB23_4.mat",
+    "N15_M07_F10_KB23_5.mat",
+    "N15_M07_F10_KB23_6.mat"
+  ],
+  "source_files_per_class": {
+    "0": [
+      "N15_M07_F10_K001_1.mat",
+      "N15_M07_F10_K001_2.mat",
+      "N15_M07_F10_K001_3.mat",
+      "N15_M07_F10_K001_4.mat",
+      "N15_M07_F10_K001_5.mat",
+      "N15_M07_F10_K001_6.mat"
+    ],
+    "1": [
+      "N15_M07_F10_KI21_1.mat",
+      "N15_M07_F10_KI21_2.mat",
+      "N15_M07_F10_KI21_3.mat",
+      "N15_M07_F10_KI21_4.mat",
+      "N15_M07_F10_KI21_5.mat",
+      "N15_M07_F10_KI21_6.mat"
+    ],
+    "2": [
+      "N15_M07_F10_KA04_1.mat",
+      "N15_M07_F10_KA04_2.mat",
+      "N15_M07_F10_KA04_3.mat",
+      "N15_M07_F10_KA04_4.mat",
+      "N15_M07_F10_KA04_5.mat",
+      "N15_M07_F10_KA04_6.mat"
+    ],
+    "3": [
+      "N15_M07_F10_KB23_1.mat",
+      "N15_M07_F10_KB23_2.mat",
+      "N15_M07_F10_KB23_3.mat",
+      "N15_M07_F10_KB23_4.mat",
+      "N15_M07_F10_KB23_5.mat",
+      "N15_M07_F10_KB23_6.mat"
+    ]
+  },
+  "channel_name": "vibration_1",
+  "source_sampling_rate": 64000,
+  "sampling_rate": 12000,
+  "resampling_method": "scipy.signal.resample_poly",
+  "original_class_ids": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "class_names": {
+    "0": "NO",
+    "1": "IF",
+    "2": "OF",
+    "3": "Mixed"
+  },
+  "known_classes": [
+    0,
+    2
+  ],
+  "unknown_classes": [
+    1,
+    3
+  ],
+  "label_map": {
+    "0": 0,
+    "2": 1
+  },
+  "inverse_label_map": {
+    "0": 0,
+    "1": 2
+  },
+  "mapped_class_names": {
+    "0": "NO",
+    "1": "OF"
+  },
+  "num_known": 2,
+  "num_unknown": 2,
+  "openness": 0.5,
+  "num_clients": 3,
+  "num_all_classes": 4,
+  "sample_length": 1024,
+  "train_signal_ratio": 0.7,
+  "train_overlap": 0.5,
+  "train_stride": 512,
+  "test_stride": 1024,
+  "samples_per_class_per_client": 100,
+  "test_samples_per_class": 30,
+  "test_total_known": 60,
+  "test_total_unknown": 60,
+  "train_val_split": "80:20",
+  "random_seed": 42
+}
